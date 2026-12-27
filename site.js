@@ -10,6 +10,36 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   }
 
+  // Fade sections in as they scroll into view (skipped when the user prefers less motion).
+  var reveal = document.querySelectorAll('[data-reveal]');
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reveal.length && 'IntersectionObserver' in window && !calm) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    reveal.forEach(function (el) { io.observe(el); });
+  } else {
+    reveal.forEach(function (el) { el.classList.add('is-in'); });
+  }
+
+  // Countdown to the date in data-countdown (an ISO time with its UTC offset).
+  var cd = document.querySelector('[data-countdown]');
+  if (cd) {
+    var target = new Date(cd.getAttribute('data-countdown')).getTime();
+    var parts = { d: cd.querySelector('[data-d]'), h: cd.querySelector('[data-h]'), m: cd.querySelector('[data-m]') };
+    var tickCd = function () {
+      var left = Math.max(0, target - Date.now());
+      var mins = Math.floor(left / 60000);
+      parts.d.textContent = Math.floor(mins / 1440);
+      parts.h.textContent = Math.floor((mins % 1440) / 60);
+      parts.m.textContent = mins % 60;
+    };
+    tickCd();
+    setInterval(tickCd, 30000);
+  }
+
   // Research page: filter labs by school, format, and search text.
   var labs = Array.prototype.slice.call(document.querySelectorAll('.lab'));
   if (!labs.length) return;
