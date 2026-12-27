@@ -24,6 +24,36 @@ document.addEventListener('DOMContentLoaded', function () {
     reveal.forEach(function (el) { el.classList.add('is-in'); });
   }
 
+
+  // 3D backdrop: load Three.js only where a page asks for it and motion is allowed.
+  var stage = document.querySelector('[data-3d]');
+  var gl = (function () { try { var c = document.createElement('canvas'); return !!(c.getContext('webgl') || c.getContext('experimental-webgl')); } catch (e) { return false; } })();
+  if (stage && gl && !calm) {
+    var base = (document.querySelector('script[src$="site.js"]') || {}).src || '';
+    base = base.replace(/site\.js(\?.*)?$/, '');
+    var three = document.createElement('script');
+    three.src = base + 'vendor/three.min.js';
+    three.onload = function () { var s = document.createElement('script'); s.src = base + 'scene3d.js'; document.body.appendChild(s); };
+    document.body.appendChild(three);
+  }
+
+  // Cards tilt toward the pointer in 3D (mouse and trackpad only).
+  var fine = window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  if (fine && !calm) {
+    document.querySelectorAll('.tile, .card-grid .card, .lab, .hero-card, .person, .event-feature > div:last-child').forEach(function (el) {
+      el.classList.add('tilt');
+      el.addEventListener('pointermove', function (e) {
+        var r = el.getBoundingClientRect();
+        var x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+        var amt = el.classList.contains('event-feature') || r.width > 600 ? 3 : 7;
+        el.style.transform = 'perspective(900px) rotateX(' + (-y * amt).toFixed(2) + 'deg) rotateY(' + (x * amt).toFixed(2) + 'deg) translateZ(0)';
+        el.style.setProperty('--gx', (x + 0.5) * 100 + '%');
+        el.style.setProperty('--gy', (y + 0.5) * 100 + '%');
+      });
+      el.addEventListener('pointerleave', function () { el.style.transform = ''; });
+    });
+  }
+
   // Countdown to the date in data-countdown (an ISO time with its UTC offset).
   var cd = document.querySelector('[data-countdown]');
   if (cd) {
