@@ -4,19 +4,266 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TJ HOSA</title>
-<style>
-  html, body { height: 100%; margin: 0; }
-  body { display: flex; align-items: center; justify-content: center; padding: 16px; box-sizing: border-box;
-         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; color: #222; background: #fff; text-align: center; }
-  h1 { font-size: 2.5rem; margin: 0 0 .5rem; }
-  p { margin: 0; color: #666; }
-  @media (prefers-color-scheme: dark) { body { color: #eee; background: #111; } p { color: #aaa; } }
-</style>
+<meta name="description" content="TJ HOSA, the HOSA–Future Health Professionals chapter at Thomas Jefferson High School for Science and Technology: what we've done this year, what's next, competition resources, events, and research opportunities.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%237B1C2E'/%3E%3Crect x='13' y='6' width='6' height='20' fill='%23F3EEE4'/%3E%3Crect x='6' y='13' width='20' height='6' fill='%23F3EEE4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Hanken+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="site.js"></script>
 </head>
 <body>
-<main>
-<h1>Coming soon</h1>
-<p>The new TJ HOSA website is on its way.</p>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="header-in">
+    <a class="wordmark" href="index.html"><span class="mark" aria-hidden="true"></span>TJ HOSA</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="documents.html">Important Documents</a></li>
+        <li><a href="competition.html">Competition Information</a></li>
+        <li><a href="events.html">Big Events</a></li>
+        <li><a href="research.html">Research</a></li>
+        <li><a href="opportunities.html">Extra Opportunities</a></li>
+        <li><a href="va-hosa.html">VA HOSA Links</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<div class="page-head page-head-home">
+  <div class="page-head-in hero-grid">
+    <div>
+      <p class="eyebrow">Thomas Jefferson High School for Science and Technology · 2026–27</p>
+      <h1>Future health <em>professionals,</em> made at TJ.</h1>
+      <p class="hero-lede">We compete, serve, meet people who work in health, and connect members with research labs that want TJ students.</p>
+      <div class="hero-cta">
+        <a class="btn" href="#year">See our year so far</a>
+        <a class="btn btn-outline" href="research.html">Find a research lab</a>
+      </div>
+    </div>
+    <aside class="hero-card" aria-labelledby="next-up">
+      <span class="flag">Next up</span>
+      <h2 id="next-up">State Leadership Conference</h2>
+      <p class="when">Feb 19–21, 2027 · DoubleTree by Hilton, Williamsburg, VA</p>
+      <div class="countdown" data-countdown="2027-02-19T08:00:00-05:00" aria-label="Time until the State Leadership Conference">
+        <div><b data-d>54</b><span>Days</span></div>
+        <div><b data-h>0</b><span>Hours</span></div>
+        <div><b data-m>0</b><span>Minutes</span></div>
+      </div>
+      <p>Our chapter has its spots at SLC. Keep up with Schoology posts and your event lead’s check-ins.</p>
+      <div class="btn-row"><a class="btn btn-sm btn-outline" href="competition.html#updates">SLC details</a></div>
+    </aside>
+  </div>
+</div>
+
+<div class="stats" aria-label="TJ HOSA by the numbers">
+  <ul>
+    <li><b>156</b><span>Members committed to compete this year</span></li>
+    <li><b>32</b><span>University labs open to our members</span></li>
+    <li><b><i>$</i>2,650</b><span>Awarded to us by TJ Academic Boosters</span></li>
+    <li><b>20<i>+</i></b><span>Health organizations we’re talking to for the spring Health Fair</span></li>
+  </ul>
+</div>
+
+<div class="ticker" aria-label="Highlights">
+  <div class="ticker-track">
+    <span>SLC · Feb 19–21 · Williamsburg</span><span>32 research labs</span><span>Spring Health Fair</span><span>Stop the Bleed training</span><span>ILC · June 22–25 · Philadelphia</span><span>$2,650 from TJAB</span><span>Join our Facebook group</span>
+    <span aria-hidden="true">SLC · Feb 19–21 · Williamsburg</span><span aria-hidden="true">32 research labs</span><span aria-hidden="true">Spring Health Fair</span><span aria-hidden="true">Stop the Bleed training</span><span aria-hidden="true">ILC · June 22–25 · Philadelphia</span><span aria-hidden="true">$2,650 from TJAB</span><span aria-hidden="true">Join our Facebook group</span>
+  </div>
+</div>
+
+<main id="main">
+<section class="about" aria-labelledby="what" data-reveal>
+  <div>
+    <span class="num">01 · About</span>
+    <h2 id="what">What Is TJ HOSA?</h2>
+    <p class="lede">TJ HOSA is our school’s chapter of HOSA–Future Health Professionals. We bring together students interested in health and medicine through competitions, hands-on activities, service, leadership, and opportunities to meet health professionals. This website brings our chapter’s information and resources together in one place.</p>
+    <p class="muted">You don’t have to compete to be a member, and money should never keep you out. If the $25 fee is hard, tell an officer and we’ll cover it privately.</p>
+  </div>
+  <ol class="pillars">
+    <li><b>Learn</b><span>Explore medicine, public health, research, and the health professions.</span></li>
+    <li><b>Lead</b><span>Run committees, events, and chapter projects.</span></li>
+    <li><b>Serve</b><span>Health fairs, blood drives, and service projects for our community.</span></li>
+    <li><b>Connect</b><span>Meet doctors, researchers, and health organizations, and find mentors.</span></li>
+    <li><b>Compete</b><span>Represent TJ in HOSA’s competitive events at SLC and ILC.</span></li>
+  </ol>
+</section>
+
+<section aria-labelledby="year" data-reveal>
+  <div class="section-head">
+    <div><span class="num">02 · Our year so far</span><h2 id="year">What we’ve done, and what’s next</h2></div>
+    <p class="updated">Updated <time datetime="2026-12-27">December 27, 2026</time></p>
+  </div>
+  <ol class="year">
+    <li>
+      <div class="mo">September<small>Kickoff</small></div>
+      <ul>
+        <li><span class="status status-done">Done</span><div><h3>Interest meeting and membership drive</h3><p>We opened the year with an interest meeting during 8B and posted the membership and affiliation form on ION. Affiliation closed September 28.</p></div></li>
+        <li><span class="status status-done">Done</span><div><h3>New officer team and committees</h3><p>Seventeen officers, chosen through applications and interviews, set up competition, activities, and social media teams.</p></div></li>
+        <li><span class="status status-done">Done</span><div><h3>Reached out to research labs</h3><p>Officers wrote to professors at universities across the region about taking TJ HOSA members into their labs.</p></div></li>
+      </ul>
+    </li>
+    <li>
+      <div class="mo">October<small>Getting started</small></div>
+      <ul>
+        <li><span class="status status-done">Done</span><div><h3>Affiliation confirmed and events assigned</h3><p>Every affiliated member got a confirmation email and an event assignment, with a form for switching events.</p></div></li>
+        <li><span class="status status-done">Done</span><div><h3>Hands-on meetings</h3><p>Meetings mixed competition updates with activities, like a Shark Tank–style medical product pitch tied to the Medical Innovation event.</p></div></li>
+        <li><span class="status status-done">Done</span><div><h3>Research applications and this website</h3><p>We launched tjhosa.com and one application form per lab, so members apply through the chapter and we send the applications on to professors.</p></div></li>
+        <li><span class="status status-done">Done</span><div><h3>Event prep guides</h3><p>Event leads published guides for Health Science, Health Professions, and Team events.</p></div></li>
+      </ul>
+    </li>
+    <li>
+      <div class="mo">November<small>Building up</small></div>
+      <ul>
+        <li><span class="status status-done">Done</span><div><h3>Fall Leadership Academy</h3><p>Members signed up for Virginia HOSA’s Fall Leadership Academy (North) on November 18.</p></div></li>
+        <li><span class="status status-done">Done</span><div><h3>SLC commitments</h3><p>Competitors confirmed they’re going to SLC, and parents and guardians signed off by November 30 so Mr. Roth could book hotels.</p></div></li>
+      </ul>
+    </li>
+    <li class="is-now">
+      <div class="mo">December<small>This month</small><span class="here">You are here</span></div>
+      <ul>
+        <li><span class="status status-done">Done</span><div><h3>TJLC, our chapter leadership conference</h3><p>Members took their events’ tests during 8th-period blocks in early December.</p></div></li>
+        <li><span class="status status-done">Done</span><div><h3>$2,650 from TJ Academic Boosters</h3><p>After the Phonathon and Funding Request Night, TJAB approved $2,650 to support our chapter this year.</p></div></li>
+        <li><span class="status status-done">Done</span><div><h3>Olivia Zhang × TJ HOSA</h3><p>Members preordered signed copies of <cite>YOUth</cite> by Olivia Zhang, founder of Cancer Kids First, for her December visit.</p></div></li>
+        <li><span class="status status-done">Done</span><div><h3>Club photo and SLC registration</h3><p>We took the yearbook photo in light blue, and SLC fees and forms were due December 14.</p></div></li>
+      </ul>
+    </li>
+    <li>
+      <div class="mo">Jan – Feb<small>Coming up</small></div>
+      <ul>
+        <li><span class="status status-next">Next</span><div><h3>SLC online testing and uploads</h3><p>Virginia HOSA’s draft calendar lists online testing January 25–29 and event uploads due February 2.</p></div></li>
+        <li><span class="status status-live">Feb 19</span><div><h3>State Leadership Conference</h3><p>February 19–21 in Williamsburg. Leadership events compete in person.</p></div></li>
+      </ul>
+    </li>
+    <li>
+      <div class="mo">Spring<small>Planning now</small></div>
+      <ul>
+        <li><span class="status status-next">Next</span><div><h3>TJ HOSA Health Fair</h3><p>A Saturday health fair open to students and families, with interactive booths from local health organizations. More than 20 have already talked with us about it.</p></div></li>
+        <li><span class="status status-next">Next</span><div><h3>Stop the Bleed training</h3><p>Fairfax County CERT has offered to teach a Stop the Bleed session for families.</p></div></li>
+        <li><span class="status status-next">Next</span><div><h3>Blood drive</h3><p>We’re planning a blood drive with partners like the American Red Cross.</p></div></li>
+        <li><span class="status status-next">Next</span><div><h3>ILC in Philadelphia</h3><p>HOSA’s International Leadership Conference runs June 22–25, 2027.</p></div></li>
+      </ul>
+    </li>
+  </ol>
+</section>
+
+<section aria-labelledby="news" data-reveal>
+  <div class="section-head">
+    <div><span class="num">03 · Announcements</span><h2 id="news">Latest Announcements</h2></div>
+  </div>
+  <!-- Newest first. Give each announcement its posting date. Move expired ones to "Past announcements" or delete them. -->
+  <div class="split">
+  <div>
+  <ul class="announcements">
+    <li>
+      <time datetime="2026-12-27">Dec 27, 2026</time>
+      <div><h3>Research update: SynAgentics is now Summer 2027 only</h3>
+      <p>Dr. Noriega will look at individual applications for Summer 2027. Each one needs a résumé, a one-page letter of interest, and 2–3 references. See the <a href="research.html">Research</a> page.</p></div>
+    </li>
+    <li>
+      <time datetime="2026-12-15">Dec 15, 2026</time>
+      <div><h3>TJ Academic Boosters approved $2,650 for TJ HOSA</h3>
+      <p>Thank you to TJAB and everyone who helped with the Phonathon. Send photos and wins to the officers so we can share them with TJAB’s newsletter.</p></div>
+    </li>
+    <li>
+      <time datetime="2026-12-12">Dec 12, 2026</time>
+      <div><h3>SLC fees and forms</h3>
+      <p>Every competitor pays the $200 competition fee on MySchoolBucks, and leadership events also pay the in-person fee. Fill out Mr. Roth’s SLC information form too. Both were due December 14. If you missed the deadline or need financial help, email Mr. Roth at <a href="mailto:mbroth@fcps.edu">mbroth@fcps.edu</a>.</p></div>
+    </li>
+    <li>
+      <time datetime="2026-12-12">Dec 12, 2026</time>
+      <div><h3>Practice for your event every week</h3>
+      <p>Read every HOSA Schoology post and reply to your event lead’s check-in. Leadership events: send Maggie He a draft or recording for feedback.</p></div>
+    </li>
+  </ul>
+
+  <details class="archive">
+    <summary>Past announcements</summary>
+    <ul>
+      <li>December 15: Olivia Zhang book pickup and club photos</li>
+      <li>November 30: Parent and guardian SLC commitment form due</li>
+      <li>October 13: Event switch form due</li>
+      <li>September 28: Membership, affiliation, and fee deadline</li>
+      <li>September 11: Interest meeting during 8B</li>
+    </ul>
+  </details>
+  </div>
+  <aside class="card deadlines" aria-labelledby="deadlines">
+    <h3 id="deadlines">Upcoming dates</h3>
+    <ol class="timeline">
+      <li><span class="when">Jan 25–29</span><span>SLC online testing (Virginia HOSA draft calendar)</span></li>
+      <li><span class="when">Feb 2</span><span>SLC event uploads due (draft calendar)</span></li>
+      <li><span class="when">Feb 19–21</span><span>State Leadership Conference, Williamsburg</span></li>
+      <li><span class="when">Spring</span><span>TJ HOSA Health Fair: <span class="tbd">date coming soon</span></span></li>
+      <li><span class="when">Jun 22–25</span><span>International Leadership Conference, Philadelphia</span></li>
+    </ol>
+  </aside>
+  </div>
+</section>
+
+<section aria-labelledby="quick" data-reveal>
+  <div class="section-head"><div><span class="num">04 · Find your way</span><h2 id="quick">Quick Links</h2></div></div>
+  <div class="tiles">
+    <a class="tile" href="documents.html"><span class="tile-title">Important Documents</span><span class="tile-sub">Chapter handbook, email lists, meeting slides</span><span class="arrow" aria-hidden="true">↗</span></a>
+    <a class="tile" href="competition.html"><span class="tile-title">Competition Information</span><span class="tile-sub">Event assignments, prep guides, SLC logistics</span><span class="arrow" aria-hidden="true">↗</span></a>
+    <a class="tile" href="events.html"><span class="tile-title">Big Events</span><span class="tile-sub">Health Fair, Stop the Bleed, Cross-Club, guest speakers</span><span class="arrow" aria-hidden="true">↗</span></a>
+    <a class="tile" href="research.html"><span class="tile-title">Research</span><span class="tile-sub">32 university labs open to TJ HOSA members</span><span class="arrow" aria-hidden="true">↗</span></a>
+    <a class="tile" href="opportunities.html"><span class="tile-title">Extra Opportunities</span><span class="tile-sub">Volunteering, programs, internships, scholarships</span><span class="arrow" aria-hidden="true">↗</span></a>
+    <a class="tile" href="va-hosa.html"><span class="tile-title">VA HOSA Links</span><span class="tile-sub">Official Virginia HOSA pages and forms</span><span class="arrow" aria-hidden="true">↗</span></a>
+  </div>
+</section>
+
+<section aria-labelledby="team" data-reveal>
+  <div class="section-head">
+    <div><span class="num">05 · The team</span><h2 id="team">2026–27 Officers</h2></div>
+    <p class="kicker">Faculty advisor: Mr. Roth</p>
+  </div>
+  <div class="board">
+    <p class="board-group">Executive team</p>
+    <div class="person"><span class="ini" aria-hidden="true">RS</span><div><b>Raashi Shah</b><span>Co-President</span></div></div>
+    <div class="person"><span class="ini" aria-hidden="true">LG</span><div><b>Liam Gandhi</b><span>Co-President</span></div></div>
+    <div class="person"><span class="ini" aria-hidden="true">AT</span><div><b>Aavyan Tendulkar</b><span>VP of Treasury</span></div></div>
+    <div class="person"><span class="ini" aria-hidden="true">PP</span><div><b>Pranav Arun Pillai</b><span>VP of Outreach</span></div></div>
+    <div class="person"><span class="ini" aria-hidden="true">MR</span><div><b>Moniyat Rahee</b><span>VP of Logistics</span></div></div>
+    <div class="person"><span class="ini" aria-hidden="true">ET</span><div><b>Emily Tran</b><span>VP of Education</span></div></div>
+    <div class="person"><span class="ini" aria-hidden="true">IZ</span><div><b>Izzy Zhao</b><span>Social Media Manager</span></div></div>
+    <p class="board-group">Competition</p>
+    <div class="person"><span class="ini" aria-hidden="true">AB</span><div><b>Ailee Byington</b><span>Competition Director</span></div></div>
+    <div class="person"><span class="ini" aria-hidden="true">SA</span><div><b>Sahana Adusumilli</b><span>Competition Director</span></div></div>
+    <div class="person"><span class="ini" aria-hidden="true">MH</span><div><b>Maggie He</b><span>Leadership &amp; Communication, Emergency Preparedness Lead</span></div></div>
+    <div class="person"><span class="ini" aria-hidden="true">CD</span><div><b>Chloe Deng</b><span>Health Science Events Lead</span></div></div>
+    <div class="person"><span class="ini" aria-hidden="true">HJ</span><div><b>Hiral Jain</b><span>Teamwork &amp; Innovation Events Lead</span></div></div>
+    <div class="person"><span class="ini" aria-hidden="true">CY</span><div><b>Christian Yoo</b><span>Clinical &amp; Health Professions Events Lead</span></div></div>
+    <p class="board-group">Activities</p>
+    <div class="person"><span class="ini" aria-hidden="true">RS</span><div><b>Rithik Samanthula</b><span>Activities Director</span></div></div>
+    <div class="person"><span class="ini" aria-hidden="true">AS</span><div><b>Athmika Sivaramakrishnan</b><span>Activities Coordinator</span></div></div>
+    <div class="person"><span class="ini" aria-hidden="true">JF</span><div><b>Jayden Flannagan</b><span>Activities Coordinator</span></div></div>
+    <div class="person"><span class="ini" aria-hidden="true">JX</span><div><b>Jinger Xu</b><span>Activities Coordinator</span></div></div>
+  </div>
+</section>
+
+<section aria-labelledby="contact" class="contact-band" data-reveal>
+  <div>
+    <h2 id="contact">Contact Us</h2>
+    <p>Chapter email: <a href="mailto:tjhssthosa@gmail.com">tjhssthosa@gmail.com</a></p>
+  </div>
+  <div class="btn-row">
+    <a class="btn btn-light" href="https://www.facebook.com/share/g/1LdUMKy2Qd/" target="_blank" rel="noopener">Join the Facebook Group</a>
+    <a class="btn btn-ghost" href="mailto:tjhssthosa@gmail.com">Email the officers</a>
+  </div>
+</section>
 </main>
+
+<footer class="site-footer">
+  <div class="footer-in">
+    <div>
+      <p class="footer-mark"><span class="mark" aria-hidden="true"></span>TJ HOSA</p>
+      <p>HOSA–Future Health Professionals · Thomas Jefferson High School for Science and Technology</p>
+    </div>
+    <p>Email us: <a href="mailto:tjhssthosa@gmail.com">tjhssthosa@gmail.com</a></p>
+  </div>
+</footer>
 </body>
 </html>
